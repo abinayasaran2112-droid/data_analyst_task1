@@ -1,0 +1,37 @@
+Initial shape: (7787, 12)
+
+Standardized column names to lowercase with underscores
+
+Missing values before cleaning:
+show_id            0
+type               0
+title              0
+director        2389
+cast             718
+country          507
+date_added        10
+release_year       0
+rating             7
+duration           0
+listed_in          0
+description        0
+
+Dropped rows with missing date_added
+
+Duplicate rows found and removed: 0
+
+Missing values after cleaning:
+show_id         0
+type            0
+title           0
+director        0
+cast            0
+country         0
+date_added      0
+release_year    0
+rating          0
+duration        0
+listed_in       0
+description     0
+
+Final shape: (7777, 12)
